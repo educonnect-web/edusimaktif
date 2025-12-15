@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>EduSimAktif | Prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN SECTION -->
+<section id="loginSection" class="login-page">
+  <div class="login-card">
+    <h2>EduSimAktif</h2>
+    <p>Masuk untuk memulai pembelajaran</p>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="login()">Masuk</button>
+    <p class="login-note">Demo akademik – bebas digunakan</p>
+  </div>
+</section>
+
+<!-- DASHBOARD SECTION -->
+<section id="dashboardSection" style="display:none;">
+
+<header class="topbar">
+  <div>
+    <h1>EduSimAktif</h1>
+    <span class="subtitle">Simulasi & Kolaborasi Pembelajaran Digital</span>
+  </div>
+  <button onclick="logout()" class="logout-btn">Logout</button>
+</header>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <button onclick="loadHome()">Beranda</button>
+    <button onclick="loadSimulasi()">Simulasi Pembelajaran</button>
+    <button onclick="loadRefleksi()">Refleksi Pembelajaran</button>
+    <button onclick="loadKolaborasi()">Ruang Kolaborasi</button>
+    <button onclick="loadProgress()">Progress & Badge</button>
+  </aside>
+
+  <main class="content" id="contentArea">
+    <!-- Konten dinamis -->
+  </main>
+
+</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
